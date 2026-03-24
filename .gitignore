@@ -1,0 +1,24 @@
+node_modules/
+.expo/
+dist/
+web-build/
+
+# env
+.env
+.env.local
+
+# native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
